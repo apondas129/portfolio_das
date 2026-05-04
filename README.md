@@ -103,7 +103,7 @@
   <div class="card">
     <h2>About Me</h2>
     <p>
-      I am a Computer Science and Engineering (CSE) student.
+      I am a Computer Science and Engineering (CSE) student at Leading University.
       I am passionate about website development and enjoy creating simple,
       responsive, and user-friendly web applications. I am continuously learning
       and improving my programming skills.
@@ -115,8 +115,8 @@
     <h2>Education</h2>
     <p>
       <b>BSc in Computer Science and Engineering (CSE)</b><br>
-      (Add Your University Name)<br>
-      CGPA: (Add CGPA)
+      Leading University <br>
+      CGPA: 2.85
     </p>
   </div>
 
@@ -136,10 +136,7 @@
   <!-- PROJECTS -->
   <div class="card">
     <h2>Projects</h2>
-    <p>
-      Currently building web development projects and improving programming skills.
-      (Add your GitHub project links here later)
-    </p>
+    <p>No major projects yet. Currently focusing on learning and building web development projects.</p>
   </div>
 
   <!-- CERTIFICATIONS -->
@@ -169,5 +166,10 @@
 
 </body>
 </html>
+
+
+
+
+
 
 
